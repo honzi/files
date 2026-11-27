@@ -44,3 +44,5 @@ while IFS= read -r line; do
   fi
   i=$((i+1))
 done < README.md
+
+echo "done $end"
