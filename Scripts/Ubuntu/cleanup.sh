@@ -5,7 +5,7 @@ set -eux
 # No args.
 # Example usage: sh cleanup.sh
 
-# Cleanup various folders.
+# CLEANUP
 > ~/.bash_history
 > ~/.minecraft/launcher_log.txt
 > ~/.python_history

@@ -5,8 +5,11 @@ set -eux
 # No args.
 # Example usage: sh offline.sh
 
-# CONFIGURE
-sh ~/iterami/repos/files/Scripts/Ubuntu/configure.sh
+# DEVICES
+sh ~/iterami/repos/files/Scripts/Ubuntu/devices.sh
+
+# SETTINGS
+sh ~/iterami/repos/files/Scripts/Ubuntu/settings.sh
 
 # CLEANUP
 sh ~/iterami/repos/files/Scripts/Ubuntu/cleanup.sh

@@ -3,18 +3,9 @@ set -eux
 
 # Version: 22.04
 # No args.
-# Example usage: sh configure.sh
+# Example usage: sh settings.sh
 
-# CONFIGURE
-sudo modprobe -r uvcvideo
-amixer set Capture nocap
-amixer set Capture 0%
-amixer set Mic mute
-amixer set Mic 0%
-sh ~/iterami/repos/Scripts/ubuntu/xrandr-scale.sh eDP1 1600 900 1920 1080 1.2 1.2
-xinput disable 'ETPS/2 Elantech Touchpad'
-xgamma -gamma 1
-
+# SETTINGS
 git config --global credential.username honzi
 git config --global user.email czechinthemail@gmail.com
 git config --global user.name 'Jan Hořava'

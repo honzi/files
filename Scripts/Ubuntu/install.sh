@@ -34,7 +34,5 @@ sudo apt-get remove bluez
 sudo apt-get remove gnome-bluetooth
 sudo apt-get remove indicator-bluetooth
 
-sh ~/iterami/repos/files/Scripts/Ubuntu/update.sh
-
-# CONFIGURE
-sh ~/iterami/repos/files/Scripts/Ubuntu/configure.sh
+# WAKEUP
+sh ~/iterami/repos/files/Scripts/Ubuntu/wakeup.sh
